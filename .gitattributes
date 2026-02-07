@@ -1,0 +1,12 @@
+# Python
+venv/
+backend/venv/
+backend/venv_backend/
+backend/venv_fresh/
+__pycache__/
+*.pyc
+
+# Frontend
+frontend/.vite/
+node_modules/
+node_modules.zip
